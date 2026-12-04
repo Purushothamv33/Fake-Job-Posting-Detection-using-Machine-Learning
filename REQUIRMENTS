@@ -1,0 +1,10 @@
+pandas
+scikit-learn
+joblib
+matplotlib
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+models/*.joblib
+.ipynb_checkpoints/
