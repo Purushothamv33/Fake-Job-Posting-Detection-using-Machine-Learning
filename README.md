@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35882524/README.md)
+
 # Fake Job Posting Detection using Machine Learning
 
 A beginner-friendly NLP and machine-learning project that classifies job advertisements as **real** or **fraudulent**.
